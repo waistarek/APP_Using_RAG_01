@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtuelle Umgebung
+.venv/
+venv/
+
+# Umgebungsvariablen / Secrets
+.env
+
+# Lokale Uploads
+uploads/
+
+# Editor-/IDE-Dateien
+.vscode/
+.idea/
+*.iml
